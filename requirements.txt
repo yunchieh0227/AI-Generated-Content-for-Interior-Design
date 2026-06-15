@@ -1,0 +1,8 @@
+diffusers>=0.27.0
+transformers>=4.40.0
+accelerate>=0.30.0
+controlnet_aux>=0.0.7
+gradio>=4.0.0
+opencv-python
+Pillow
+safetensors

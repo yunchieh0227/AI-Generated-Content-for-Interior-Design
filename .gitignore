@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model / cache artifacts
+*.safetensors
+*.ckpt
+.cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
